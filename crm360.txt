@@ -1,0 +1,6 @@
+PORT=5000
+
+MONGO_URI=mongodb+srv://anusuyasivaraj17_db_user:<db_password>@m0free.qkvhv4y.mongodb.net/?appName=M0free
+JWT_SECRET=crm360_secret_key
+
+JWT_EXPIRES_IN=7d
