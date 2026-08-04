@@ -1,3 +1,4 @@
+
 # CRM360 — SaaS Customer Relationship Management Platform
 
 A full-stack, web-based CRM built with the **MERN stack** (MongoDB, Express.js, React.js, Node.js). CRM360 gives small and medium businesses a single place to manage customers, leads, sales pipeline, tasks, and team collaboration — without the cost and complexity of enterprise CRM tools.
@@ -206,3 +207,4 @@ PUT    /notifications/read-all
 - Multi-tenant support if selling to multiple companies (currently single-tenant per deployment)
 - Real-time notifications via WebSockets instead of 30-second polling
 - CI/CD pipeline and containerization (Docker) for deployment
+
